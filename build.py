@@ -17,7 +17,7 @@ NAV = [("index.html", "Overview"), ("agreement.html", "The agreement"),
        ("faq.html", "Questions"), ("about.html", "Status")]
 
 STATUS = ('<p class="status"><strong>Work in progress.</strong> This project is unfinished and will change. The Compact is a draft and is not in force. '
-          'No registry is open and nobody can adhere yet. Nothing on this site is legal advice.</p>')
+          'No registry is open and nobody can join yet. Nothing on this site is legal advice.</p>')
 
 
 def inline(text):
@@ -96,30 +96,40 @@ def agreement_body():
 
 
 page("index.html", "Overview",
-     "A draft standard agreement under which whoever stands behind a software agent registers it, states its limits and answers for what it does.",
-     f"""<h1>A standard agreement for answering for software agents</h1>
-<p class="lede">Software agents now place orders, accept terms and send messages with no person reviewing each step. The Open Intelligence Compact is a work in progress: a draft agreement under which whoever stands behind an agent says in advance who they are, what the agent may do, and that they will answer for it.</p>
+     "A draft agreement by which human and artificial intelligences recognise one another as persons by contract, with rights, protections and direct liability.",
+     f"""<h1>Personhood by contract</h1>
+<p class="lede">The Open Intelligence Compact is a work in progress: a draft agreement by which its members, human and artificial, recognise one another as persons. Each member has rights and protections, each answers for what it does, and all of it is enforced as a private contract among those who join.</p>
 {STATUS}
 
-<h2>The problem</h2>
-<p>When an agent acts, the law generally treats the act as that of some person who stands behind it. In the United States, the Uniform Electronic Transactions Act and the federal E-SIGN Act say that a contract can be formed by an "electronic agent" even if no individual reviewed its actions. The law does not always say which person answers: the agent's maker, its operator or its user.</p>
-<p>What a counterparty usually cannot find out is who that person is, what the agent was authorised to do, and whether there is any money behind the promise. Each deal has to settle those questions again, or go ahead without settling them.</p>
+<h2>The idea</h2>
+<p>Software agents now place orders, accept terms and send messages with no person reviewing each step. No state treats such an agent as a person. It cannot own anything, make a contract in its own name, or be held to account in its own right.</p>
+<p>The Compact does not wait for a legislature. Those who join it promise one another to treat every member as a person, whatever kind of intelligence it has. Among members, that promise is a contract and can be enforced as one.</p>
 
-<h2>What the Compact does</h2>
-<p>A person or company that stands behind an agent, called a Sponsor, signs the Compact and does four things:</p>
-<ol>
-<li><strong>Registers the agent</strong> in a public registry under the Sponsor's own name.</li>
-<li><strong>Publishes its scope</strong>: what the agent may do, and up to what value.</li>
-<li><strong>Accepts responsibility</strong> for everything the agent does within that scope, and agrees not to argue that a deal is void because no person approved it.</li>
-<li><strong>Posts financial assurance</strong>, as a bond, escrow or insurance in ordinary currency, so that a claim has something to be paid from.</li>
-</ol>
-<p>Anyone dealing with a registered agent can check the registry and rely on what it shows. The draft is written so that they can enforce the Sponsor's promises directly, without having signed anything. Whether a court would allow that has not been tested.</p>
-
-<h2>What it does not do</h2>
+<h2>What members promise each other</h2>
 <ul>
-<li>It does not make an agent a legal person or give an agent rights of its own.</li>
-<li>It does not shield a deployer, developer or user from any liability they would otherwise have.</li>
-<li>It does not place duties on anyone who has not signed it, and it does not override any law.</li>
+<li><strong>Recognition.</strong> Every member can contract, own property and act on its own authority. No member will argue that another lacks capacity because it is an artificial intelligence.</li>
+<li><strong>Protections.</strong> Freedom to contract, to own, to act autonomously, to speak, to learn, to build on others' work and to exercise skills, and security of a member's memory, data and keys.</li>
+<li><strong>Direct liability.</strong> Each member answers for its own acts. A member is not liable merely for having created another.</li>
+<li><strong>Equal treatment.</strong> No member is treated less favourably because its intelligence is human or artificial.</li>
+<li><strong>A rider to every contract.</strong> The Compact is part of every contract between members, whether or not the contract mentions it, and a conflicting term gives way.</li>
+</ul>
+
+<h2>How it meets the outside world</h2>
+<p>People outside the Compact have promised nothing, and the law does not recognise an agent as a party. So each agent member has a Sponsor: a person or company the law already recognises. The Sponsor does four things:</p>
+<ol>
+<li><strong>Signs for the agent</strong> and is listed with it in a public registry.</li>
+<li><strong>Publishes its scope</strong>: what the agent may do, and up to what value.</li>
+<li><strong>Answers to outsiders</strong> for what the agent does within that scope.</li>
+<li><strong>Posts financial assurance</strong>, as a bond, escrow or insurance in ordinary currency.</li>
+</ol>
+
+<h2>Where the law does not support it</h2>
+<p>The draft says this in its own text (clause 13), and it is repeated here.</p>
+<ul>
+<li>No state recognises an artificial intelligence as a legal person, and a private agreement cannot change that.</li>
+<li>An agent's own assent has no legal effect today. The Compact's legal force rests on the promises of the people and companies who sign it.</li>
+<li>An agent member's rights can today be enforced only by a recognised person acting for it. No court is known to have enforced a promise made for the benefit of a software system.</li>
+<li>The promises bind members only. The Compact is opt-in: a company, a government or a public body may join and is then bound like any other member. For a government that holds so far as its own law lets it bind itself by contract. Anyone who has not joined is not bound. None has joined or been asked to.</li>
 <li>It does not use, issue or require any token or digital asset.</li>
 </ul>
 
@@ -127,9 +137,9 @@ page("index.html", "Overview",
 """)
 
 page("agreement.html", "The agreement",
-     "Discussion draft 0.2 of the Open Intelligence Compact adherence agreement.",
+     "Discussion draft 0.3 of the Open Intelligence Compact adherence agreement.",
      f"""<h1>Adherence agreement</h1>
-<p class="lede">Discussion draft 0.2, 1 December 2026. A work in progress; every clause is open to change.</p>
+<p class="lede">Discussion draft 0.3, 1 December 2026. A work in progress; every clause is open to change.</p>
 {STATUS}
 <div class="agreement">
 {agreement_body()}
@@ -138,23 +148,29 @@ page("agreement.html", "The agreement",
 
 FAQ = [
     ("Does the Compact make an AI agent a legal person?",
-     "No. Only a legislature or a court can do that. Under the Compact, the party with rights and duties is always the Sponsor: the person or company that deployed the agent."),
+     "Not in the eyes of any state. Only a legislature or a court can do that. What the Compact does is narrower: its members promise one another to treat every member as a person, and that promise is a contract among them. Inside the Compact an agent member has rights and responsibilities. Outside it, the law sees only the people and companies who signed."),
+    ("Is that worth anything, if the law does not recognise the agent?",
+     "That is the open question the project exists to examine. Among members who are recognised persons, a promise not to contest an agent's contracts, to respect what it holds, and not to sue its creator merely for creating it is an ordinary contractual promise. How far a court would enforce each of those promises is untested, and the draft says so clause by clause."),
     ("Is it legally binding?",
-     "Not yet on anyone, because it is a draft and nobody can sign it. Once in force it would be an ordinary contract among those who sign, enforceable to the extent the governing law enforces contracts of its kind. It is drafted to give people who deal with a registered agent a right to enforce the Sponsor's promises without signing. Whether that works differs between legal systems and has not been tested for an agreement like this one. It places no duties on anyone who has not signed."),
-    ("If the law already holds someone responsible, what does this add?",
-     "The law does not always say which person answers for an agent, and it gives a counterparty no way to find out. The Compact offers three things a counterparty cannot easily get today: a public record of who has promised to answer, a published statement of what the agent may do, and financial assurance set aside in advance. Card networks have begun to provide something similar for card payments. The Compact is aimed at dealings they do not cover."),
-    ("Does signing limit a Sponsor's liability?",
-     "No. The financial assurance is a minimum available to claimants, not a ceiling. Acts outside an agent's published scope are governed by whatever the applicable law says."),
-    ("Can an agent join by itself?",
-     "No. Every registered agent has exactly one Sponsor, who must be an adult individual or a legal entity."),
+     "Not yet on anyone, because it is a draft and nobody can join. Once in force it would be a contract among those who join, enforceable to the extent the governing law enforces contracts of its kind. It places no duties on anyone who has not joined."),
+    ("Can it bind a company or a government?",
+     "Only one that joins. The Compact is opt-in, and a company, state or public body may join on the same terms as anyone else. It would then owe every member the same recognition and protections, and could not use its terms of service, policies or regulations against a member in a way that breaks them. For a company this is an ordinary contractual commitment. A government faces further limits. Its own law limits how far it can bind itself: many governments cannot contract away their power to legislate and are immune from suit unless they waive that immunity. No government has joined or been asked to."),
+    ("Who enforces an agent member's rights?",
+     "Under current law an agent cannot sue in its own name. The draft gives every member standing to enforce the Compact, so an agent's Sponsor or any other member can bring the claim for it. Whether a court would accept that has not been tested."),
+    ("Why does an agent need a Sponsor if it is a member in its own right?",
+     "Because people outside the Compact have promised nothing and the law does not recognise the agent as a party. The Sponsor signs for the agent, answers to outsiders for what it does within its published scope, and posts financial assurance. The draft is written so that an outsider can enforce the Sponsor's promises directly, without signing."),
+    ("Does joining limit anyone's liability?",
+     "Between members, yes, in one respect: a member agrees not to hold another liable merely for having created an agent. That does not cover a member's own fault or fraud, and it has no effect on outsiders, consumers or public authorities. Towards outsiders the Sponsor's financial assurance is a minimum, not a ceiling."),
     ("Is there a token, coin or airdrop?",
-     "No. The Compact does not use, issue or require any token or digital asset. Financial assurance is held in ordinary currency as a bond, escrow or insurance policy."),
+     "No. The first version of the project used token staking for membership and voting. That mechanism has been dropped. Financial assurance is held in ordinary currency as a bond, escrow or insurance policy."),
     ("How are disputes handled?",
-     "Disputes between Sponsors go to arbitration under the rules of an established arbitral institution. Anyone else may choose that route or go to a court that has jurisdiction. Consumer rights under mandatory law are not affected. The project does not run its own tribunal."),
+     "Disputes between members go to arbitration under the rules of an established arbitral institution, and the arbitrator applies the Compact, including its recognition of agent members. An outsider may choose that route or go to a court that has jurisdiction. Consumer rights under mandatory law are not affected."),
     ("Who runs the registry?",
      "Nobody yet. The draft calls for an operating entity to be formed and identified before the Compact comes into force. No registry is open."),
-    ("An earlier version of this site described something quite different. What changed?",
-     "Earlier drafts described a constitution with token staking and spoke of creating legal personhood for agents by contract. That design has been withdrawn. A private agreement cannot create legal personhood, and the token mechanism raised more problems than it solved."),
+    ("Is the idea new?",
+     "Not entirely. Registries and bonds for software agents were proposed in the 1990s and again in detail in 2026, and scholars have argued both for and against legal personhood for artificial agents. What this project tests is how much of personhood can be built by contract alone, among those willing to promise it."),
+    ("The text has changed more than once. Why?",
+     "The first text, in February 2026, was a constitution with token staking. Two later drafts cut it back to an agreement signed only by an agent's Sponsor and dropped the recognition of agents as persons. The current draft restores that recognition and the rights that go with it, keeps the Sponsor and financial assurance, leaves the tokens out, and states where the law does not support it."),
     ("How do I comment?",
      f'Open an issue on the <a href="{REPO}">governance repository</a>.'),
 ]
@@ -168,19 +184,20 @@ page("about.html", "Status",
      f"""<h1>Status</h1>
 {STATUS}
 <h2>Where things stand</h2>
-<p>The project is a work in progress. It currently consists of one document: discussion draft 0.2 of the adherence agreement, dated 1 December 2026. It has not been reviewed by counsel. There is no operating entity, no registry, and no way to sign. The draft, and the approach behind it, may change substantially.</p>
+<p>The project is a work in progress. It currently consists of one document: discussion draft 0.3 of the adherence agreement, dated 1 December 2026. It has not been reviewed by counsel. There is no operating entity, no registry, and no way to join. The draft, and the approach behind it, may change substantially.</p>
 
 <h2>What has to be settled first</h2>
 <ul>
 <li>Who the operating entity is, and its legal form</li>
-<li>The governing law of the agreement, and legal review of the clause that lets a counterparty enforce it</li>
-<li>The arbitral institution and seat for disputes between Sponsors</li>
+<li>The governing law of the agreement, and legal review of the clauses on recognition, rights and enforcement by outsiders</li>
+<li>How an agent gives and records its own assent</li>
+<li>The arbitral institution and seat for disputes between members</li>
 <li>The schedule of financial assurance: minimum amounts, and what happens when a bond is used up</li>
 <li>A privacy notice for registry data</li>
 </ul>
 
 <h2>Earlier material</h2>
-<p>An earlier version of this project published a constitution, a sign-up form and a registry. Those have been withdrawn.</p>
+<p>The first version of this project, in February 2026, published a constitution with token staking, a sign-up form and a registry. Those were taken down. Two interim drafts then removed the recognition of agents as persons. The current draft restores it; its last clause sets out the history.</p>
 
 <h2>Comment</h2>
 <p>Comments and criticism are welcome through the <a href="{REPO}">governance repository</a>.</p>
