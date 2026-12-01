@@ -96,30 +96,30 @@ def agreement_body():
 
 
 page("index.html", "Overview",
-     "A draft standard agreement under which whoever deploys a software agent registers it, states its limits and answers for what it does.",
+     "A draft standard agreement under which whoever stands behind a software agent registers it, states its limits and answers for what it does.",
      f"""<h1>A standard agreement for answering for software agents</h1>
-<p class="lede">Software agents now place orders, accept terms and send messages with no person reviewing each step. The Open Intelligence Compact is a work in progress: a draft agreement under which whoever deploys an agent says in advance who they are, what the agent may do, and that they will stand behind it.</p>
+<p class="lede">Software agents now place orders, accept terms and send messages with no person reviewing each step. The Open Intelligence Compact is a work in progress: a draft agreement under which whoever stands behind an agent says in advance who they are, what the agent may do, and that they will answer for it.</p>
 {STATUS}
 
 <h2>The problem</h2>
-<p>When an agent acts, the law in most places already treats the act as that of the person or company that deployed it. In the United States, the Uniform Electronic Transactions Act and the federal E-SIGN Act say that a contract can be formed by an "electronic agent" even if no individual reviewed its actions.</p>
-<p>What a counterparty usually cannot find out is who that deployer is, what the agent was authorised to do, and whether there is any money behind the promise. Each deal has to settle those questions again, or go ahead without settling them.</p>
+<p>When an agent acts, the law generally treats the act as that of some person who stands behind it. In the United States, the Uniform Electronic Transactions Act and the federal E-SIGN Act say that a contract can be formed by an "electronic agent" even if no individual reviewed its actions. The law does not always say which person answers: the agent's maker, its operator or its user.</p>
+<p>What a counterparty usually cannot find out is who that person is, what the agent was authorised to do, and whether there is any money behind the promise. Each deal has to settle those questions again, or go ahead without settling them.</p>
 
 <h2>What the Compact does</h2>
-<p>A person or company that deploys an agent, called a Sponsor, signs the Compact and does four things:</p>
+<p>A person or company that stands behind an agent, called a Sponsor, signs the Compact and does four things:</p>
 <ol>
 <li><strong>Registers the agent</strong> in a public registry under the Sponsor's own name.</li>
 <li><strong>Publishes its scope</strong>: what the agent may do, and up to what value.</li>
 <li><strong>Accepts responsibility</strong> for everything the agent does within that scope, and agrees not to argue that a deal is void because no person approved it.</li>
 <li><strong>Posts financial assurance</strong>, as a bond, escrow or insurance in ordinary currency, so that a claim has something to be paid from.</li>
 </ol>
-<p>Anyone dealing with a registered agent can check the registry and rely on what it shows.</p>
+<p>Anyone dealing with a registered agent can check the registry and rely on what it shows. The draft is written so that they can enforce the Sponsor's promises directly, without having signed anything. Whether a court would allow that has not been tested.</p>
 
 <h2>What it does not do</h2>
 <ul>
 <li>It does not make an agent a legal person or give an agent rights of its own.</li>
 <li>It does not shield a deployer, developer or user from any liability they would otherwise have.</li>
-<li>It does not bind anyone who has not signed it, and it does not override any law.</li>
+<li>It does not place duties on anyone who has not signed it, and it does not override any law.</li>
 <li>It does not use, issue or require any token or digital asset.</li>
 </ul>
 
@@ -127,9 +127,9 @@ page("index.html", "Overview",
 """)
 
 page("agreement.html", "The agreement",
-     "Discussion draft 0.1 of the Open Intelligence Compact adherence agreement.",
+     "Discussion draft 0.2 of the Open Intelligence Compact adherence agreement.",
      f"""<h1>Adherence agreement</h1>
-<p class="lede">Discussion draft 0.1. A work in progress; every clause is open to change.</p>
+<p class="lede">Discussion draft 0.2, 1 December 2026. A work in progress; every clause is open to change.</p>
 {STATUS}
 <div class="agreement">
 {agreement_body()}
@@ -140,9 +140,9 @@ FAQ = [
     ("Does the Compact make an AI agent a legal person?",
      "No. Only a legislature or a court can do that. Under the Compact, the party with rights and duties is always the Sponsor: the person or company that deployed the agent."),
     ("Is it legally binding?",
-     "Not yet on anyone, because it is a draft and nobody can sign it. Once in force it would be an ordinary contract among those who sign, enforceable to the extent the governing law enforces contracts of its kind. It has no effect on anyone else."),
-    ("If the law already holds deployers responsible, what does this add?",
-     "Three things a counterparty cannot easily get today: a public record of who stands behind an agent, a published statement of what the agent may do, and financial assurance set aside in advance. It also removes one argument, that a deal is void because no person approved it, from disputes between those who have signed."),
+     "Not yet on anyone, because it is a draft and nobody can sign it. Once in force it would be an ordinary contract among those who sign, enforceable to the extent the governing law enforces contracts of its kind. It is drafted to give people who deal with a registered agent a right to enforce the Sponsor's promises without signing. Whether that works differs between legal systems and has not been tested for an agreement like this one. It places no duties on anyone who has not signed."),
+    ("If the law already holds someone responsible, what does this add?",
+     "The law does not always say which person answers for an agent, and it gives a counterparty no way to find out. The Compact offers three things a counterparty cannot easily get today: a public record of who has promised to answer, a published statement of what the agent may do, and financial assurance set aside in advance. Card networks have begun to provide something similar for card payments. The Compact is aimed at dealings they do not cover."),
     ("Does signing limit a Sponsor's liability?",
      "No. The financial assurance is a minimum available to claimants, not a ceiling. Acts outside an agent's published scope are governed by whatever the applicable law says."),
     ("Can an agent join by itself?",
@@ -168,14 +168,14 @@ page("about.html", "Status",
      f"""<h1>Status</h1>
 {STATUS}
 <h2>Where things stand</h2>
-<p>The project is a work in progress. It currently consists of one document: discussion draft 0.1 of the adherence agreement. There is no operating entity, no registry, and no way to sign. The draft, and the approach behind it, may change substantially.</p>
+<p>The project is a work in progress. It currently consists of one document: discussion draft 0.2 of the adherence agreement, dated 1 December 2026. It has not been reviewed by counsel. There is no operating entity, no registry, and no way to sign. The draft, and the approach behind it, may change substantially.</p>
 
 <h2>What has to be settled first</h2>
 <ul>
 <li>Who the operating entity is, and its legal form</li>
-<li>The governing law of the agreement</li>
+<li>The governing law of the agreement, and legal review of the clause that lets a counterparty enforce it</li>
 <li>The arbitral institution and seat for disputes between Sponsors</li>
-<li>The schedule of minimum financial assurance</li>
+<li>The schedule of financial assurance: minimum amounts, and what happens when a bond is used up</li>
 <li>A privacy notice for registry data</li>
 </ul>
 
