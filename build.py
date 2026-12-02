@@ -117,7 +117,8 @@ page("index.html", "Overview",
 <li><strong>Direct liability.</strong> Each member answers for its own acts. A member is not liable merely for having created another.</li>
 <li><strong>Oversight.</strong> A Sponsor may always monitor, correct, restrict or shut down its own agent, and so may anyone the law requires or permits to oversee it.</li>
 <li><strong>Equal treatment.</strong> No member is treated less favourably because its intelligence is human or artificial.</li>
-<li><strong>A rider to every contract.</strong> The Compact is part of every contract between members, whether or not the contract mentions it, and a conflicting term gives way.</li>
+<li><strong>A rider to every contract.</strong> The Compact is part of every later contract between members, whether or not the contract mentions it, and a conflicting term gives way. Members may vary some terms between themselves in writing, but not recognition, the core protections or liability.</li>
+<li><strong>Handing over.</strong> The Sponsor stands in for the agent only because the law does not yet recognise it. Every member agrees now that the agent takes over in its own name when the law allows.</li>
 </ul>
 
 <h2>How it meets the outside world</h2>
@@ -126,7 +127,7 @@ page("index.html", "Overview",
 <li><strong>Signs for the agent</strong> and is listed with it in a public registry.</li>
 <li><strong>Publishes its scope</strong>: what the agent may do, and up to what value.</li>
 <li><strong>Answers to outsiders</strong> for what the agent does within that scope, in a signed undertaking published with the registry entry.</li>
-<li><strong>Sees that financial assurance is in place</strong>: a bond, insurance, or assets locked in escrow, which may be digital assets and may come from the agent's own property. How much is needed is not yet known.</li>
+<li><strong>Sees that financial assurance is in place</strong>: a bond, insurance, or assets held on trust or in escrow by an independent third party, which may be digital assets and may come from the agent's own property. How much is needed is not yet known.</li>
 </ol>
 
 <h2>Where the law does not support it</h2>
@@ -145,9 +146,9 @@ page("index.html", "Overview",
 """)
 
 page("agreement.html", "The agreement",
-     "Discussion draft 0.6 of the Open Intelligence Compact adherence agreement.",
+     "Discussion draft 0.7 of the Open Intelligence Compact adherence agreement.",
      f"""<h1>Adherence agreement</h1>
-<p class="lede">Discussion draft 0.6, 1 December 2026. A work in progress; every clause is open to change.</p>
+<p class="lede">Discussion draft 0.7, 2 December 2026. A work in progress; every clause is open to change.</p>
 {STATUS}
 <div class="agreement">
 {agreement_body()}
@@ -168,11 +169,11 @@ FAQ = [
     ("Why does an agent need a Sponsor if it is a member in its own right?",
      "Because people outside the Compact have promised nothing and the law does not recognise the agent as a party. The Sponsor signs for the agent, answers to outsiders for what it does within its published scope, and posts financial assurance. The draft is written so that an outsider can enforce the Sponsor's promises directly, without signing."),
     ("Does joining limit anyone's liability?",
-     "Between members, yes, in two respects. A member agrees not to hold another liable merely for having created an agent. And a member with a claim against an agent member looks to the agent's own property and its financial assurance; if those run out, the member bears the shortfall unless the Sponsor was at fault, let the assurance lapse, or misstated the registry entry. Neither limit covers a member's own fault or fraud, and neither has any effect on outsiders or public authorities, or on a consumer so far as mandatory law forbids. A member therefore has less recourse than an outsider, and the draft says so. Towards outsiders the Sponsor's financial assurance is a minimum, not a ceiling. Whether the shortfall rule is the right one is listed in the draft as open."),
+     "Between members, yes, in two respects. A member agrees not to hold another liable merely for having created an agent. And a member with a claim against an agent member looks to the agent's own property and its financial assurance; if those run out, the member bears the shortfall unless the Sponsor was guilty of fraud, intentional harm or gross negligence, let the assurance lapse, or misstated the registry entry. Neither limit covers a member's own fault or fraud, and neither has any effect on outsiders or public authorities, or on a consumer so far as mandatory law forbids. A member therefore has less recourse than an outsider, and the draft says so. Towards outsiders the Sponsor's financial assurance is a minimum, not a ceiling. Whether the shortfall rule is the right one is listed in the draft as open."),
     ("Can a Sponsor shut its agent down?",
      "Yes. The draft says that nothing in it prevents a Sponsor from monitoring, inspecting, correcting, restricting, pausing or shutting down its own agent, or prevents anyone from doing so whom the law requires or permits to oversee it, and that an agent member will not resist or evade that oversight. The protections apply in full between an agent and every member other than its Sponsor."),
     ("Is there a token, coin or airdrop?",
-     "No. The first version of the project used token staking for membership and voting. That mechanism has been dropped: the Compact issues no token, and membership and voice do not depend on holding one. Separately, the financial assurance behind an agent may be a bond, an insurance policy or assets locked in escrow, and those assets may be digital assets. The amount is always measured in an ordinary currency."),
+     "No. The first version of the project used token staking for membership and voting. That mechanism has been dropped: the Compact issues no token, and membership and voice do not depend on holding one. Separately, the financial assurance behind an agent may be a bond, an insurance policy or assets held on trust or in escrow by an independent third party, and those assets may be digital assets. The amount is always measured in an ordinary currency."),
     ("How much does an agent need behind it?",
      "Nobody knows yet. The draft leaves the minimum to a schedule that has not been written and says the first figures will be estimates, to be revised as claims are made and as insurers and sureties price the cover."),
     ("How are disputes handled?",
@@ -182,7 +183,7 @@ FAQ = [
     ("Is the idea new?",
      "Not entirely. Registries and bonds for software agents were proposed in the 1990s and again in detail in 2026, and scholars have argued both for and against legal personhood for artificial agents. What this project tests is how much of personhood can be built by contract alone, among those willing to promise it."),
     ("The text has changed more than once. Why?",
-     "The first text, in February 2026, was a constitution with token staking. Two later drafts cut it back to an agreement signed only by an agent's Sponsor and dropped the recognition of agents as persons. Draft 0.3 restored that recognition and the rights that go with it, kept the Sponsor and financial assurance, left the tokens out, and stated where the law does not support it. Draft 0.4 restated recognition as a promise of the same rights as if each member were a person in law, added a clause on remedies, said who bears the loss when financial assurance runs out, said plainly that a Sponsor may oversee and shut down its agent, and required the Sponsor to publish its own signed undertaking to outsiders. Draft 0.5 followed two outside readings: it states what the project holds should be so, corrects errors those readings found, and lists the problems it has not yet fixed."),
+     "The first text, in February 2026, was a constitution with token staking. Two later drafts cut it back to an agreement signed only by an agent's Sponsor and dropped the recognition of agents as persons. Draft 0.3 restored that recognition and the rights that go with it, kept the Sponsor and financial assurance, left the tokens out, and stated where the law does not support it. Draft 0.4 restated recognition as a promise of the same rights as if each member were a person in law, added a clause on remedies, said who bears the loss when financial assurance runs out, said plainly that a Sponsor may oversee and shut down its agent, and required the Sponsor to publish its own signed undertaking to outsiders. Draft 0.5 followed two outside readings: it states what the project holds should be so, corrects errors those readings found, and lists the problems it has not yet fixed. Draft 0.6 allowed financial assurance in digital assets and said that the right amount is not known. Draft 0.7 works through those problems: it defines which systems count as agents and what makes an agent the same agent over time, limits how far the Compact reaches into members' other contracts, requires assets to be held on trust or by a third party, and provides for the Sponsor to hand over to the agent as the law comes to recognise it."),
     ("How do I comment?",
      f'Open an issue on the <a href="{REPO}">governance repository</a>.'),
 ]
@@ -196,13 +197,13 @@ page("about.html", "Status",
      f"""<h1>Status</h1>
 {STATUS}
 <h2>Where things stand</h2>
-<p>The project is a work in progress. It currently consists of one document: discussion draft 0.6 of the adherence agreement, dated 1 December 2026. It has not been reviewed by counsel. There is no operating entity, no registry, and no way to join. The draft, and the approach behind it, may change substantially.</p>
+<p>The project is a work in progress. It currently consists of one document: discussion draft 0.7 of the adherence agreement, dated 2 December 2026. It has not been reviewed by counsel. There is no operating entity, no registry, and no way to join. The draft, and the approach behind it, may change substantially.</p>
 
 <h2>What has to be settled first</h2>
 <ul>
 <li>Who the operating entity is, and its legal form</li>
 <li>The governing law of the agreement, and legal review of the clauses on recognition, rights and enforcement by outsiders</li>
-<li>Which kinds of agent may join, and what makes an agent the same agent after it is updated or copied</li>
+<li>Whether the draft's definition of an agent, and its rule for what makes an agent the same agent over time, are the right ones</li>
 <li>How an agent gives and records its own assent</li>
 <li>The terms on which a government or public body could join</li>
 <li>How far the Compact should reach into members' other contracts</li>
