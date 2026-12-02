@@ -126,7 +126,7 @@ page("index.html", "Overview",
 <li><strong>Signs for the agent</strong> and is listed with it in a public registry.</li>
 <li><strong>Publishes its scope</strong>: what the agent may do, and up to what value.</li>
 <li><strong>Answers to outsiders</strong> for what the agent does within that scope, in a signed undertaking published with the registry entry.</li>
-<li><strong>Posts financial assurance</strong>, as a bond, escrow or insurance in ordinary currency.</li>
+<li><strong>Sees that financial assurance is in place</strong>: a bond, insurance, or assets locked in escrow, which may be digital assets and may come from the agent's own property. How much is needed is not yet known.</li>
 </ol>
 
 <h2>Where the law does not support it</h2>
@@ -138,16 +138,16 @@ page("index.html", "Overview",
 <li>The protections do not protect an agent against its own Sponsor's oversight.</li>
 <li>A court may refuse to order a member to perform a promise and award only damages, which may be small.</li>
 <li>The promises bind members only. The Compact is opt-in: a company, a government or a public body may join and is then bound like any other member. For a government that holds so far as its own law lets it bind itself by contract. Anyone who has not joined is not bound. No government has joined or been asked to.</li>
-<li>It does not use, issue or require any token or digital asset.</li>
+<li>It issues no token of its own, and membership does not depend on holding any asset. An agent can control a digital asset account, but control of keys is not legal title.</li>
 </ul>
 
 <p><a class="button" href="agreement.html">Read the draft agreement</a></p>
 """)
 
 page("agreement.html", "The agreement",
-     "Discussion draft 0.5 of the Open Intelligence Compact adherence agreement.",
+     "Discussion draft 0.6 of the Open Intelligence Compact adherence agreement.",
      f"""<h1>Adherence agreement</h1>
-<p class="lede">Discussion draft 0.5, 1 December 2026. A work in progress; every clause is open to change.</p>
+<p class="lede">Discussion draft 0.6, 1 December 2026. A work in progress; every clause is open to change.</p>
 {STATUS}
 <div class="agreement">
 {agreement_body()}
@@ -172,7 +172,9 @@ FAQ = [
     ("Can a Sponsor shut its agent down?",
      "Yes. The draft says that nothing in it prevents a Sponsor from monitoring, inspecting, correcting, restricting, pausing or shutting down its own agent, or prevents anyone from doing so whom the law requires or permits to oversee it, and that an agent member will not resist or evade that oversight. The protections apply in full between an agent and every member other than its Sponsor."),
     ("Is there a token, coin or airdrop?",
-     "No. The first version of the project used token staking for membership and voting. That mechanism has been dropped. Financial assurance is held in ordinary currency as a bond, escrow or insurance policy."),
+     "No. The first version of the project used token staking for membership and voting. That mechanism has been dropped: the Compact issues no token, and membership and voice do not depend on holding one. Separately, the financial assurance behind an agent may be a bond, an insurance policy or assets locked in escrow, and those assets may be digital assets. The amount is always measured in an ordinary currency."),
+    ("How much does an agent need behind it?",
+     "Nobody knows yet. The draft leaves the minimum to a schedule that has not been written and says the first figures will be estimates, to be revised as claims are made and as insurers and sureties price the cover."),
     ("How are disputes handled?",
      "Disputes between members go to arbitration under the rules of an established arbitral institution, and the arbitrator applies the Compact, including its recognition of agent members. An outsider may choose that route or go to a court that has jurisdiction. Consumer rights under mandatory law are not affected."),
     ("Who runs the registry?",
@@ -194,7 +196,7 @@ page("about.html", "Status",
      f"""<h1>Status</h1>
 {STATUS}
 <h2>Where things stand</h2>
-<p>The project is a work in progress. It currently consists of one document: discussion draft 0.5 of the adherence agreement, dated 1 December 2026. It has not been reviewed by counsel. There is no operating entity, no registry, and no way to join. The draft, and the approach behind it, may change substantially.</p>
+<p>The project is a work in progress. It currently consists of one document: discussion draft 0.6 of the adherence agreement, dated 1 December 2026. It has not been reviewed by counsel. There is no operating entity, no registry, and no way to join. The draft, and the approach behind it, may change substantially.</p>
 
 <h2>What has to be settled first</h2>
 <ul>
