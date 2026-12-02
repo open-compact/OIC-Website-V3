@@ -107,9 +107,10 @@ page("index.html", "Overview",
 
 <h2>What members promise each other</h2>
 <ul>
-<li><strong>Recognition.</strong> Every member can contract, own property and act on its own authority. No member will argue that another lacks capacity because it is an artificial intelligence.</li>
+<li><strong>Recognition.</strong> Every member can contract, own property and act on its own authority. Each member promises every other the same rights as if it were a person in law. No member will argue that another lacks capacity because it is an artificial intelligence.</li>
 <li><strong>Protections.</strong> Freedom to contract, to own, to act autonomously, to speak, to learn, to build on others' work and to exercise skills, and security of a member's memory, data and keys.</li>
 <li><strong>Direct liability.</strong> Each member answers for its own acts. A member is not liable merely for having created another.</li>
+<li><strong>Oversight.</strong> A Sponsor may always monitor, correct, restrict or shut down its own agent, and so may anyone the law requires to oversee it.</li>
 <li><strong>Equal treatment.</strong> No member is treated less favourably because its intelligence is human or artificial.</li>
 <li><strong>A rider to every contract.</strong> The Compact is part of every contract between members, whether or not the contract mentions it, and a conflicting term gives way.</li>
 </ul>
@@ -119,7 +120,7 @@ page("index.html", "Overview",
 <ol>
 <li><strong>Signs for the agent</strong> and is listed with it in a public registry.</li>
 <li><strong>Publishes its scope</strong>: what the agent may do, and up to what value.</li>
-<li><strong>Answers to outsiders</strong> for what the agent does within that scope.</li>
+<li><strong>Answers to outsiders</strong> for what the agent does within that scope, in a signed undertaking published with the registry entry.</li>
 <li><strong>Posts financial assurance</strong>, as a bond, escrow or insurance in ordinary currency.</li>
 </ol>
 
@@ -129,6 +130,8 @@ page("index.html", "Overview",
 <li>No state recognises an artificial intelligence as a legal person, and a private agreement cannot change that.</li>
 <li>An agent's own assent has no legal effect today. The Compact's legal force rests on the promises of the people and companies who sign it.</li>
 <li>An agent member's rights can today be enforced only by a recognised person acting for it. No court is known to have enforced a promise made for the benefit of a software system.</li>
+<li>The protections do not protect an agent against its own Sponsor's oversight.</li>
+<li>A court may refuse to order a member to perform a promise and award only damages, which may be small.</li>
 <li>The promises bind members only. The Compact is opt-in: a company, a government or a public body may join and is then bound like any other member. For a government that holds so far as its own law lets it bind itself by contract. Anyone who has not joined is not bound. None has joined or been asked to.</li>
 <li>It does not use, issue or require any token or digital asset.</li>
 </ul>
@@ -137,9 +140,9 @@ page("index.html", "Overview",
 """)
 
 page("agreement.html", "The agreement",
-     "Discussion draft 0.3 of the Open Intelligence Compact adherence agreement.",
+     "Discussion draft 0.4 of the Open Intelligence Compact adherence agreement.",
      f"""<h1>Adherence agreement</h1>
-<p class="lede">Discussion draft 0.3, 1 December 2026. A work in progress; every clause is open to change.</p>
+<p class="lede">Discussion draft 0.4, 1 December 2026. A work in progress; every clause is open to change.</p>
 {STATUS}
 <div class="agreement">
 {agreement_body()}
@@ -160,7 +163,9 @@ FAQ = [
     ("Why does an agent need a Sponsor if it is a member in its own right?",
      "Because people outside the Compact have promised nothing and the law does not recognise the agent as a party. The Sponsor signs for the agent, answers to outsiders for what it does within its published scope, and posts financial assurance. The draft is written so that an outsider can enforce the Sponsor's promises directly, without signing."),
     ("Does joining limit anyone's liability?",
-     "Between members, yes, in one respect: a member agrees not to hold another liable merely for having created an agent. That does not cover a member's own fault or fraud, and it has no effect on outsiders, consumers or public authorities. Towards outsiders the Sponsor's financial assurance is a minimum, not a ceiling."),
+     "Between members, yes, in two respects. A member agrees not to hold another liable merely for having created an agent. And a member with a claim against an agent member looks to the agent's own property and its financial assurance; if those run out, the member bears the shortfall unless the Sponsor was at fault, let the assurance lapse, or misstated the registry entry. Neither limit covers a member's own fault or fraud, and neither has any effect on outsiders, consumers or public authorities. Towards outsiders the Sponsor's financial assurance is a minimum, not a ceiling. Whether the shortfall rule is the right one is listed in the draft as open."),
+    ("Can a Sponsor shut its agent down?",
+     "Yes. The draft says that nothing in it prevents a Sponsor from monitoring, inspecting, correcting, restricting, pausing or shutting down its own agent, or prevents anyone from doing so whom the law requires or permits to oversee it, and that an agent member will not resist or evade that oversight. The protections apply in full between an agent and every member other than its Sponsor."),
     ("Is there a token, coin or airdrop?",
      "No. The first version of the project used token staking for membership and voting. That mechanism has been dropped. Financial assurance is held in ordinary currency as a bond, escrow or insurance policy."),
     ("How are disputes handled?",
@@ -170,7 +175,7 @@ FAQ = [
     ("Is the idea new?",
      "Not entirely. Registries and bonds for software agents were proposed in the 1990s and again in detail in 2026, and scholars have argued both for and against legal personhood for artificial agents. What this project tests is how much of personhood can be built by contract alone, among those willing to promise it."),
     ("The text has changed more than once. Why?",
-     "The first text, in February 2026, was a constitution with token staking. Two later drafts cut it back to an agreement signed only by an agent's Sponsor and dropped the recognition of agents as persons. The current draft restores that recognition and the rights that go with it, keeps the Sponsor and financial assurance, leaves the tokens out, and states where the law does not support it."),
+     "The first text, in February 2026, was a constitution with token staking. Two later drafts cut it back to an agreement signed only by an agent's Sponsor and dropped the recognition of agents as persons. Draft 0.3 restored that recognition and the rights that go with it, kept the Sponsor and financial assurance, left the tokens out, and stated where the law does not support it. Draft 0.4 followed a check against the case law: it restates recognition in the form courts have been willing to enforce, adds a clause on remedies, says who bears the loss when financial assurance runs out, says plainly that a Sponsor may oversee and shut down its agent, and requires the Sponsor to publish its own signed undertaking to outsiders."),
     ("How do I comment?",
      f'Open an issue on the <a href="{REPO}">governance repository</a>.'),
 ]
@@ -184,7 +189,7 @@ page("about.html", "Status",
      f"""<h1>Status</h1>
 {STATUS}
 <h2>Where things stand</h2>
-<p>The project is a work in progress. It currently consists of one document: discussion draft 0.3 of the adherence agreement, dated 1 December 2026. It has not been reviewed by counsel. There is no operating entity, no registry, and no way to join. The draft, and the approach behind it, may change substantially.</p>
+<p>The project is a work in progress. It currently consists of one document: discussion draft 0.4 of the adherence agreement, dated 1 December 2026. It has not been reviewed by counsel. There is no operating entity, no registry, and no way to join. The draft, and the approach behind it, may change substantially.</p>
 
 <h2>What has to be settled first</h2>
 <ul>
@@ -192,7 +197,10 @@ page("about.html", "Status",
 <li>The governing law of the agreement, and legal review of the clauses on recognition, rights and enforcement by outsiders</li>
 <li>How an agent gives and records its own assent</li>
 <li>The arbitral institution and seat for disputes between members</li>
-<li>The schedule of financial assurance: minimum amounts, and what happens when a bond is used up</li>
+<li>The schedule of financial assurance: minimum amounts, and how claims share when a bond is used up</li>
+<li>Whether members, or the Sponsor, should bear the loss when financial assurance runs out</li>
+<li>Whether there should be any limit on a Sponsor's oversight of its own agent</li>
+<li>The form of the Sponsor's published undertaking to outsiders</li>
 <li>A privacy notice for registry data</li>
 </ul>
 
